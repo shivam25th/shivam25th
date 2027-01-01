@@ -41,11 +41,3 @@ I'm interested in Artificial Intelligence, Machine Learning and Software Develop
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
-## 🚀 Projects
-
-### Bank Customer Churn Prediction using ANN
-
-An end-to-end deep learning project for predicting bank customer churn using TensorFlow and Keras, deployed on Streamlit.
-
-[![Source Code](https://img.shields.io/badge/Source%20Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shivam25th/ANN-Classification-Churn)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://ann-classification-churn-shivam.streamlit.app/)
