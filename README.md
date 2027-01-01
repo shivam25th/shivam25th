@@ -1,4 +1,4 @@
-# Hi, I'm Shivam Modi 👋
+# Hey, Shivam this side :)
 
 I'm interested in Artificial Intelligence, Machine Learning, Data Analytics and Data Science. I enjoy solving problems, experimenting with new technologies and applying what I learn to real-world projects.
 
